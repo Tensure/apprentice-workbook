@@ -15,4 +15,18 @@
  */
 module.exports = (age) => {
     // Your code here
+        if (age <= 2) {
+        return "baby"
+    } else if (age >= 2 && age <= 13) {
+        return "kid"
+
+    } else if (age >= 13 && age <= 19) {
+        return "Teen"
+
+    } else if (age >= 19 && age <= 30) {
+        return "Young Adult"
+
+    } else {
+        return "Dead"
+        }
 }
