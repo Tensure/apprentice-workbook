@@ -13,4 +13,15 @@
  */
 module.exports = (num) => {
    // Your code goes here
+      let factor = 1
+   if (num < 0) {
+      throw new Error("Number cannot be negative")
+   } else if (num === 0) {
+      return 1
+   }
+   for (let i = num; i > 1; i--) {
+      factor *= i
+   }
+      return factor
+
 };
