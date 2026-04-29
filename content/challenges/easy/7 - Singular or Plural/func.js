@@ -8,6 +8,4 @@
  *
  * @returns {boolean}
  */
-module.exports = (word) => {
-    
-};
+module.exports = (word) => word.slice(-1) === "s"
