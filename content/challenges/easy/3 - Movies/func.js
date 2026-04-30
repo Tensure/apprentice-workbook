@@ -18,4 +18,13 @@
  */
 module.exports = (customerMoney, isMovieFull, rating, age, isParentWith) => {
     // Your code here
+    if (customerMoney >= 8 && !isMovieFull) {
+        if (rating === "PG") {
+            return true;
+        }
+        if (rating === "R" && (age >= 17 || isParentWith) {
+            return true;
+        }
+    }
+    return false
 };

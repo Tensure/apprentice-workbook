@@ -12,4 +12,13 @@
  */
 module.exports = (num) => {
     // your code here
+    if (num % 3 === 0 && num % 5 === 0) {
+        return "Hello Tensure"
+    } else if (num % 3 === 0) {
+        return "Hello"
+    } else if (num % 5 === 0) {
+        return "Tensure"
+    } else {
+        return "Goodbye Tensure"
+    }
 };

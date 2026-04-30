@@ -16,4 +16,19 @@
  */
 module.exports = (cards) => {
     // Your code here
+        let sum = 0
+    for (let i = 0; i < cards.length; i++) {
+        if (typeof cards[i] === "number") {
+            sum += cards[i]
+        } else if (["J", "Q", "K"].includes(cards[i])) {
+            sum += 10
+        } else if (cards[i] === "A") {
+            if (sum + 11 <= 21) {
+                sum += 11
+            } else {
+                sum += 1
+            }
+        }
+    }
+    return sum === 21 ? "Blackjack!": sum > 21? true : false
 };

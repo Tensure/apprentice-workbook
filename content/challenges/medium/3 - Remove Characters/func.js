@@ -7,6 +7,4 @@
  *
  * @returns {string}
  */
-module.exports = (str) => {
-    // your code here
-}
+module.exports = (str) => str.replace(/[^a-zA-Z0-9 _-]/g, "")

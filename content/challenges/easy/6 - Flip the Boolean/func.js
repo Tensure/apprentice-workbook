@@ -7,4 +7,9 @@
  */
 module.exports = (bool) => {
     // your code here
+        if (typeof bool === "boolean" ) {
+        return !bool
+    } else {
+        return "boolean expected"
+    }
 };
