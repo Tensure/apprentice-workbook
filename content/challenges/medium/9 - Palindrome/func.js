@@ -10,4 +10,6 @@
  */
 module.exports = (str) => {
     // Your code here
+    let reversedWord = str.toLowerCase().split("").reverse().join("")
+        return str.toLowerCase() === reversedWord ? true: false
 }

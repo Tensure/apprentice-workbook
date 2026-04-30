@@ -10,4 +10,11 @@
  */
 module.exports = (word) => {
     // your code here
+        let noDupes = ""
+    for (let i = 0; i < word.length; i++) {
+        if (word[i] !== word[i-1]) {
+            noDupes += word[i]
+         }
+    }
+    return noDupes
 }

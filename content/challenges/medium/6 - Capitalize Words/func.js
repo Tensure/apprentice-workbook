@@ -11,4 +11,6 @@
  */
 module.exports = (str) => {
     // Your code here
+        let cap = str.split(" ")
+    return cap.map(cap => cap[0].toUpperCase() + cap.slice(1)).join(" ")
 }
